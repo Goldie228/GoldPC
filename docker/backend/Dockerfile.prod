@@ -9,7 +9,7 @@ ARG SERVICE_NAME=CatalogService
 # =============================================================================
 # Этап 1: Сборка — Компиляция с SDK
 # =============================================================================
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG SERVICE_NAME
 
 WORKDIR /src

@@ -10,7 +10,7 @@ ARG SERVICE_PORT=5001
 # =============================================================================
 # Этап 1: Сборка — Компиляция и тестирование
 # =============================================================================
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG SERVICE_NAME
 
 WORKDIR /src
