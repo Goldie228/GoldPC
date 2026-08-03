@@ -37,7 +37,7 @@ RUN dotnet publish "AuthService.csproj" -c Release -o /app/publish --no-restore 
 # =============================================================================
 # Этап 3: Среда выполнения — Минимальный безопасный образ
 # =============================================================================
-FROM mcr.microsoft.com/dotnet/aspnet:8.0-alpine AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-alpine AS runtime
 
 # Безопасность: Установка необходимых пакетов
 # - ca-certificates: Для TLS/SSL соединений

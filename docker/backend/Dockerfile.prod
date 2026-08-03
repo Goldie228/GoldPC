@@ -55,7 +55,7 @@ RUN dotnet publish "${SERVICE_NAME}.csproj" -c Release -o /app/publish --no-rest
 # =============================================================================
 # Этап 3: Среда выполнения — Минимальный безопасный production образ
 # =============================================================================
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
 
 # Безопасность: Установка curl для проверок здоровья и ca-certificates для TLS
 RUN apt-get update && \
